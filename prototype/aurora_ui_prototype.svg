@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="660" viewBox="0 0 980 660">
+<defs><style>
+.ui{font-family:'Segoe UI',Arial,sans-serif}.title{font-size:26px;font-weight:700;fill:#172338}.sub{font-size:12px;fill:#687386}.h{font-size:14px;font-weight:700;fill:#26344a}.body{font-size:12px;fill:#293548}.muted{font-size:11px;fill:#758196}.btn{font-size:11px;fill:#26344a}.th{font-size:11px;font-weight:700;fill:#4a586d}
+</style></defs>
+<rect width="980" height="660" fill="#f1f3f7"/>
+<rect width="980" height="34" fill="#ededed" stroke="#b8b8b8"/><g class="ui body"><text x="12" y="22">Файл</text><text x="62" y="22">Воспроизведение</text><text x="204" y="22">Вид</text><text x="250" y="22">Справка</text></g>
+<text class="ui title" x="20" y="78">Aurora Player</text><text class="ui sub" x="20" y="101">Настольный аудиоплеер</text>
+<rect x="689" y="62" width="145" height="36" rx="3" fill="#e8edf5" stroke="#d5dce7"/><text class="ui btn" x="761" y="84" text-anchor="middle">＋ Добавить файлы</text>
+<rect x="842" y="62" width="119" height="36" rx="3" fill="#e8edf5" stroke="#d5dce7"/><text class="ui btn" x="901" y="84" text-anchor="middle">Добавить папку</text>
+<rect x="18" y="120" width="558" height="407" fill="#fff"/><rect x="590" y="120" width="372" height="407" fill="#fff"/>
+<text class="ui h" x="32" y="150">Плейлист</text><text class="ui muted" x="558" y="150" text-anchor="end">4 трека</text>
+<rect x="30" y="165" width="534" height="302" fill="#fff" stroke="#dce2eb"/><rect x="31" y="166" width="532" height="31" fill="#edf1f7"/>
+<g class="ui th"><text x="42" y="186">Название</text><text x="284" y="186">Исполнитель</text><text x="530" y="186" text-anchor="middle">Время</text></g><rect x="31" y="231" width="532" height="31" fill="#dce8ff"/>
+<g class="ui body"><text x="42" y="218">Late Evening</text><text x="284" y="218">Unknown Artist</text><text x="530" y="218" text-anchor="middle">03:34</text><text x="42" y="252" fill="#234b91">Quiet City</text><text x="284" y="252" fill="#234b91">Aurora</text><text x="530" y="252" text-anchor="middle" fill="#234b91">03:08</text><text x="42" y="283">First Snow</text><text x="284" y="283">Instrumental</text><text x="530" y="283" text-anchor="middle">04:05</text><text x="42" y="314">Blue Lines</text><text x="284" y="314">Unknown Artist</text><text x="530" y="314" text-anchor="middle">03:21</text></g>
+<rect x="30" y="478" width="117" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/><text class="ui btn" x="88" y="500" text-anchor="middle">Удалить</text><rect x="423" y="478" width="141" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/><text class="ui btn" x="493" y="500" text-anchor="middle">Очистить плейлист</text>
+<text class="ui h" x="606" y="150">Сейчас играет</text><rect x="681" y="174" width="190" height="184" fill="#243b63"/><circle cx="776" cy="266" r="74" fill="#2d4b7b" stroke="#496796" stroke-width="2"/><circle cx="776" cy="266" r="41" fill="#35598e" stroke="#6f89b3"/><text x="776" y="285" text-anchor="middle" font-family="Segoe UI Symbol,Arial" font-size="54" fill="#fff">♫</text>
+<text class="ui h" x="606" y="390">Quiet City</text><text class="ui muted" x="606" y="414">Aurora</text><line x1="604" y1="435" x2="948" y2="435" stroke="#dce2eb"/><text class="ui muted" x="606" y="463">ФОРМАТ OGG · 03:08</text>
+<rect x="18" y="539" width="944" height="96" fill="#fff"/>
+<g><rect x="86" y="550" width="116" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/><rect x="208" y="550" width="156" height="35" rx="2" fill="#315fc4"/><rect x="370" y="550" width="118" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/><rect x="494" y="550" width="116" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/><rect x="616" y="550" width="140" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/><rect x="762" y="550" width="116" height="35" rx="2" fill="#e8edf5" stroke="#d5dce7"/></g>
+<g class="ui btn" text-anchor="middle"><text x="144" y="572">Предыдущий</text><text x="286" y="572" fill="#fff" font-weight="700">▶ Воспроизвести</text><text x="429" y="572">Стоп</text><text x="552" y="572">Следующий</text><text x="686" y="572">Перемешать: выкл.</text><text x="820" y="572">Повтор: выкл.</text></g>
+<text class="ui muted" x="32" y="608">00:00</text><rect x="86" y="597" width="820" height="12" rx="5" fill="#dce3ef"/><rect x="86" y="597" width="18" height="12" rx="5" fill="#9aa9c0"/><text class="ui muted" x="918" y="608">03:08</text><text class="ui sub" x="20" y="651">Готово · 4 композиции в плейлисте</text>
+</svg>
